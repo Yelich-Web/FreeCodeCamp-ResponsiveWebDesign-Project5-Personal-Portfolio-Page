@@ -1,0 +1,188 @@
+** start of index.html **
+
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <title>
+      Portfolio
+    </title>
+  </head>
+  <body>
+    <header>
+      <nav id="navbar">
+        <ul>
+          <a class="nav-link" href="#welcome-section">About</a>
+          <a class="nav-link" href="#projects">Projects</a>
+          <a class="nav-link" href="#contact-section">Contact</a>
+        </ul>
+      </nav>
+    </header>
+    <section id="welcome-section">
+      <h1>Hello I am Yelich-Web</h1>
+      <p>a web designer</p>
+    </section>
+    <section id="projects">
+      <h1 >Projects</h1>
+      <p class="project-paragraph">Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+       
+       
+       
+        <div class="project-tile">
+        
+       <img src='https://i.postimg.cc/HxCv0c64/survey-form-screenshot.jpg' border='0' alt='survey-form-screenshot' class="img-project"></a></div>
+       <p>Survey form</p>
+       <a id="project-link" href="https://yelich-web.github.io/FreeCodeCamp-ResponsiveWebDesign-Project1-Survey-Form/" target="_blank">Live Demo</a></div>
+       
+       
+       <div class="project-tile">
+        
+       <img src='https://i.postimg.cc/KjtBtbGS/tributepagescreenshot2.jpg' border='0' alt='survey-form-screenshot' class="img-project"></a></div>
+       <p>Tribute page</p>
+       <a id="project-link" href="https://yelich-web.github.io/FreeCodeCamp-ResponsiveWebDesign-Project2-Tribute-Page/" target="_blank">Live Demo</a>
+       
+       
+       <div class="project-tile">
+        
+       <img src='https://i.postimg.cc/Kv4fMDmJ/technical-documentation-page-screenshot.jpg' border='0' alt='survey-form-screenshot' class="img-project"></a></div>
+       <p>Technical documentation page</p>
+       <a id="project-link" href="https://yelich-web.github.io/FreeCodeCamp-ResponsiveWebDesign-Project3-Technical-documentation-page/" target="_blank">Live Demo</a>
+       <div class="project-tile">
+        
+       <img src='https://i.postimg.cc/d1qmt8Wd/product-landing-page-screenshot1.jpg' border='0' alt='survey-form-screenshot' class="img-project"></a></div>
+    <p>Product landing page</p>
+        <a id="project-link" href="https://yelich-web.github.io/FreeCodeCamp-ResponsiveWebDesign-Project4-Product-Landing-Page/"target="_blank"
+>Live Demo</a>
+
+       
+    </section>
+
+    <section id="contact-section">
+      <h1>Contact</h1>
+      <p class="contact-paragraph">Lorem ipsum dolor sit amet, consectetur adipiscing elit.<br>Praesent tempus leo nibh, quis accumsan nunc laoreet non.</p>
+      <a href="https://yelich-web.github.io" target="_blank" id="profile-link"><i class="fa-brands fa-github fa-2x"></i></a>
+      <a href="" target="_blank" id="profile-link"><i class="fa-solid fa-envelope fa-2x" style="color:blue;"></i></a>
+
+    </section>
+
+    <footer>
+      <p class="footer-paragraph">Project created for FCC!</p>
+    </footer>
+  </body>
+</html>
+
+** end of index.html **
+
+** start of styles.css **
+
+
+:root{
+  --pinksection:rgb(233, 220, 220);
+}
+
+#navbar{
+  width:100%;
+  position:fixed;
+ top:0;
+  border-radius:10px;background-color:black;
+  ;
+  display:flex;
+  justify-content:space-around;
+  align-items:center;
+
+}
+
+.nav-link{
+  text-decoration:none;
+  font-size:30px;
+  color:pink;
+  line-height:40 px;
+  margin-left:50px;
+}
+
+.nav-link:hover{
+  color:white;
+  text-decoration:underline;
+}
+
+#welcome-section{
+  height:100vh;
+  text-align:center;
+  background-color:var(--pinksection);
+  border-radius:10px;
+}
+
+h1{
+  position:relative;
+  top:30%;
+  font-size:40px;
+  ;
+}
+p{
+  position:relative;
+  top:30%;
+  font-size:30px;
+  text-decoration:underline;
+}
+
+
+.img-project{
+  display:block;
+  width:100%;
+  height:auto;
+  min-width:200px;
+  margin-top:40px;
+}
+
+  
+
+#projects{
+  background-color:white;
+  text-align:center;
+}
+.project-paragraph{
+  text-decoration:none;
+}
+.project-link{
+  text-decoration:none;
+  cursor:pointer;
+  font-weight:bold;
+}
+
+#contact-section{
+  text-align:center;
+  background-color:var(--pinksection);
+  border-radius:10px;
+}
+
+.contact-paragraph{
+  font-size:16px;
+  text-decoration:none;
+}
+footer {
+  background-color:black;
+  border-radius:10px;
+  color:white;
+ 
+display:flex;
+  justify-content:flex-end;
+  align-items:center;
+  padding-right:20px;
+}
+.footer-paragraph{
+  font-size:16px;
+  text-decoration:none;
+}
+
+@media only screen and (max-width :600px) {
+  .footer-paragraph{
+    font-weight:bolder;
+    color:red;
+  }
+  
+}
+
+** end of styles.css **
+

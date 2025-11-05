@@ -1,0 +1,105 @@
+:root{
+  --pinksection:rgb(233, 220, 220);
+}
+
+#navbar{
+  width:100%;
+  position:fixed;
+ top:0;
+  border-radius:10px;background-color:black;
+  ;
+  display:flex;
+  justify-content:space-around;
+  align-items:center;
+
+}
+
+.nav-link{
+  text-decoration:none;
+  font-size:30px;
+  color:pink;
+  line-height:40 px;
+  margin-left:50px;
+}
+
+.nav-link:hover{
+  color:white;
+  text-decoration:underline;
+}
+
+#welcome-section{
+  height:100vh;
+  text-align:center;
+  background-color:var(--pinksection);
+  border-radius:10px;
+}
+
+h1{
+  position:relative;
+  top:30%;
+  font-size:40px;
+  ;
+}
+p{
+  position:relative;
+  top:30%;
+  font-size:30px;
+  text-decoration:underline;
+}
+
+
+.img-project{
+  display:block;
+  width:100%;
+  height:auto;
+  min-width:200px;
+  margin-top:40px;
+}
+
+  
+
+#projects{
+  background-color:white;
+  text-align:center;
+}
+.project-paragraph{
+  text-decoration:none;
+}
+.project-link{
+  text-decoration:none;
+  cursor:pointer;
+  font-weight:bold;
+}
+
+#contact-section{
+  text-align:center;
+  background-color:var(--pinksection);
+  border-radius:10px;
+}
+
+.contact-paragraph{
+  font-size:16px;
+  text-decoration:none;
+}
+footer {
+  background-color:black;
+  border-radius:10px;
+  color:white;
+ 
+display:flex;
+  justify-content:flex-end;
+  align-items:center;
+  padding-right:20px;
+}
+.footer-paragraph{
+  font-size:16px;
+  text-decoration:none;
+}
+
+@media only screen and (max-width :600px) {
+  .footer-paragraph{
+    font-weight:bolder;
+    color:red;
+  }
+  
+}
